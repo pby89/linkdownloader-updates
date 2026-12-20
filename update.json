@@ -1,0 +1,13 @@
+{
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://gitee.com/pengbiyun89/linkdownloader-updates/releases/download/v1.8/linkdownloader-v1.8.apk",
+  "apkUrls": [
+    "https://gitee.com/pengbiyun89/linkdownloader-updates/releases/download/v1.8/linkdownloader-v1.8.apk",
+    "https://github.com/pby89/linkdownloader-updates/releases/download/v1.8/linkdownloader-v1.8.apk"
+  ],
+  "sha256": "4d2947b9ecca85d99bf1b0438518148024bbd0048522dfb4ad912521b0e18bd9",
+  "size": 12343265,
+  "notes": "修复界面文字不显示的问题：文字颜色缺少不透明度（alpha=0）导致主界面与微信连接器页的标题、说明、状态文字全部透明，只剩按钮可见。本版统一补全为不透明。",
+  "force": false
+}
