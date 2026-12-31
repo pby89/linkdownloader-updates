@@ -1,13 +1,13 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
-  "apkUrl": "https://gitee.com/pengbiyun89/linkdownloader-updates/releases/download/v2.3/linkdownloader-v2.3.apk",
+  "versionCode": 15,
+  "versionName": "2.4",
+  "apkUrl": "https://gitee.com/pengbiyun89/linkdownloader-updates/releases/download/v2.4/linkdownloader-v2.4.apk",
   "apkUrls": [
-    "https://gitee.com/pengbiyun89/linkdownloader-updates/releases/download/v2.3/linkdownloader-v2.3.apk",
-    "https://github.com/pby89/linkdownloader-updates/releases/download/v2.3/linkdownloader-v2.3.apk"
+    "https://gitee.com/pengbiyun89/linkdownloader-updates/releases/download/v2.4/linkdownloader-v2.4.apk",
+    "https://github.com/pby89/linkdownloader-updates/releases/download/v2.4/linkdownloader-v2.4.apk"
   ],
-  "sha256": "682f4570e9a4520ac72703e1dfe254d4fe962750a86550d50176fbbbb74748c0",
-  "size": 12408713,
-  "notes": "1. 买断价格调整为 9.9 元（激活页、使用说明、免责声明与激活码工作台同步更新）。2. 沿用 v2.2 全部功能：微信连接器扫码绑定修复、系统分享直达自动下载、视频号卡片提示。",
+  "sha256": "5d177f2bc9fe8d5eb4c95eb1efac2ccefbaff435c657fdf5132fab5970e314b5",
+  "size": 12416869,
+  "notes": "1. 修复更新版本后微信连接器断连、App 显示运行中但微信端显示未连接的问题：轮询期间每 60 秒向微信续报在线状态（notifystart），停止时上报离线；覆盖安装或重启后自动拉起连接器后台服务。2. 凭据失效（被同微信号的新绑定替换/微信里解除连接）时如实提示「凭据已失效，需要重新绑定」，不再显示已连接。3. 重新扫码绑定会带上本机已有机器人凭据，微信仍绑定着旧机器人时直接复用，不再每次扫码都新建机器人把旧会话顶成未连接。",
   "force": false
 }
