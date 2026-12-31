@@ -1,13 +1,13 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
-  "apkUrl": "https://gitee.com/pengbiyun89/linkdownloader-updates/releases/download/v2.2/linkdownloader-v2.2.apk",
+  "versionCode": 14,
+  "versionName": "2.3",
+  "apkUrl": "https://gitee.com/pengbiyun89/linkdownloader-updates/releases/download/v2.3/linkdownloader-v2.3.apk",
   "apkUrls": [
-    "https://gitee.com/pengbiyun89/linkdownloader-updates/releases/download/v2.2/linkdownloader-v2.2.apk",
-    "https://github.com/pby89/linkdownloader-updates/releases/download/v2.2/linkdownloader-v2.2.apk"
+    "https://gitee.com/pengbiyun89/linkdownloader-updates/releases/download/v2.3/linkdownloader-v2.3.apk",
+    "https://github.com/pby89/linkdownloader-updates/releases/download/v2.3/linkdownloader-v2.3.apk"
   ],
-  "sha256": "228440953f6fb53fbf8e1ab0d916fd69279cefdb40459320fd60c210e6a8b859",
-  "size": 12408717,
-  "notes": "1. 修复微信连接器扫码后仍显示未绑定：绑定轮询改为应用级并持久化待绑定二维码，切到微信扫码或进程被清理后回来自动补收凭据。2. 系统分享直达：从其它 App 分享面板选「链接下载器」后自动识别并立即开始下载。3. 微信里直接转发的视频号卡片协议只下发占位文字，连接器收到时改为提示改用「复制链接」链接文字或系统分享。",
+  "sha256": "682f4570e9a4520ac72703e1dfe254d4fe962750a86550d50176fbbbb74748c0",
+  "size": 12408713,
+  "notes": "1. 买断价格调整为 9.9 元（激活页、使用说明、免责声明与激活码工作台同步更新）。2. 沿用 v2.2 全部功能：微信连接器扫码绑定修复、系统分享直达自动下载、视频号卡片提示。",
   "force": false
 }
